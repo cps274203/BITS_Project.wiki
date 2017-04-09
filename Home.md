@@ -1,7 +1,5 @@
 Welcome to the BITS_Project wiki!
 
-Welcome to the RTPExtractor wiki!
-
 Chapter 1: VoIP Call Quality
 
 Background
